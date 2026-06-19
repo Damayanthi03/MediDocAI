@@ -1,4 +1,5 @@
 #  MediDoc AI
+![MediDoc AI](assets/home.png)
 
 MediDoc AI is an AI-powered medical chatbot that provides basic healthcare guidance using Large Language Models (LLMs). It helps users understand symptoms, diseases, medications, and medical reports through natural conversations.
 
